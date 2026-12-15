@@ -1,0 +1,13 @@
+header, nav, main, article, section, aside, footer {
+  margin: 8px;
+  padding: 12px 16px;
+  border: 2px solid;
+  border-radius: 12px;
+}
+
+header, footer { color: #79c0ff; }
+nav            { color: #ffcf5c; }
+main           { color: #7ee787; }
+article        { color: #d2a8ff; }
+section        { color: #ff9bce; }
+aside          { color: #ffa657; }
